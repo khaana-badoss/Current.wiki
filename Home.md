@@ -14,6 +14,8 @@
 <li><strong>Why important for UPSC:</strong> Shows how India’s <strong>Act East Policy</strong> uses ASEAN ties to boost development in the Northeast.</li>
 </ul>
 <hr>
+
+The headquarters of ASEAN is located in Jakarta, Indonesia. 🏢
 <h2>🌐 2. Multilateralism</h2>
 <ul>
 <li><strong>Multilateralism</strong> = many countries working together (instead of just two).</li>
